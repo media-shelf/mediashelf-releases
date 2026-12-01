@@ -1,7 +1,9 @@
 # MediaShelf releases
 
-This repository holds the official download files for MediaShelf, a free catalogue app for Windows and Linux.
+This repository holds the official download files for MediaShelf, a catalogue app for your own movies, series, music, games and audio books on Windows, Linux and Mac.
 
-MediaShelf is free software under the GNU General Public License, version 3 (GPLv3). That is a copyleft license: you may use, share and change the software, provided that any derivative work is also released under GPLv3.
+MediaShelf is pay-what-you-want software. All rights reserved.
 
-Windows and Linux builds are published as GitHub Releases. Please download those official files from the Releases page.
+Please download the official files from the Releases page or from https://mediashelf.site. The help guide is at https://mediashelf.site/MediaShelf-Help.pdf. Tips are welcome at https://ko-fi.com/mediashelf.
+
+This product uses the TMDb API but is not endorsed or certified by TMDb.
